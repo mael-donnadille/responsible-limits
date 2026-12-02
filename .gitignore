@@ -1,0 +1,34 @@
+﻿# Compilation
+build/
+out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# Binaires C++
+*.exe
+*.dll
+*.obj
+*.o
+*.a
+*.lib
+*.pdb
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.vs/
+
+# Logs
+*.log
+
+# Donnees locales
+data/runtime/
+
+# Fichiers systeme
+Thumbs.db
+.DS_Store
